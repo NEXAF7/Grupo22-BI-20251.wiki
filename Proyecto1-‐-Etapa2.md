@@ -13,7 +13,7 @@ git clone https://github.com/NEXAF7/Grupo22-BI-20251.git
 #### Paso 2: Ir al directorio correcto 
 
 ```
-cd \GitHub\Grupo22-BI-20251\Proyectos\Proyecto1\Etapa2>cd back_end
+cd Documents\GitHub\Grupo22-BI-20251\Proyectos\Proyecto1\Etapa2>cd back_end
 ```
 
 #### Paso 3: Instalar dependencias
