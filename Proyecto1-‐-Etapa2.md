@@ -1,5 +1,7 @@
 ## Proyecto1 - Etapa2
 
+Video Link: 
+
 ### Ejecución de la aplicación
 
 #### Paso 1: Clonar repositorio
@@ -31,5 +33,3 @@ python app.py
 ```
 http://localhost:5000
 ```
-
-Video Link: 
