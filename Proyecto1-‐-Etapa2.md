@@ -1,6 +1,6 @@
 ## Proyecto1 - Etapa2
 
-Video Link: 
+Video Link: https://youtu.be/mbDkKsDd6sE
 
 ### Ejecución de la aplicación
 
